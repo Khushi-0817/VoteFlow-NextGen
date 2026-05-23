@@ -1,0 +1,42 @@
+name: VoteFlow CI/CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+
+  build-and-deploy:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18
+
+      - name: Install Dependencies
+        run: npm install
+
+      - name: Verify Project Structure
+        run: |
+          echo "Checking files..."
+          ls
+
+      - name: Simulated Build
+        run: |
+          echo "Building VoteFlow Platform..."
+
+      - name: Simulated Deployment
+        run: |
+          echo "Deploying Election Monitoring System..."
+
+      - name: CI/CD Success
+        run: |
+          echo "VoteFlow Deployment Successful"

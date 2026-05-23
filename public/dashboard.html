@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Election Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="dashboard">
+
+<div class="sidebar">
+
+<div class="logo">
+VoteFlow
+</div>
+
+<div class="menu">
+
+<button onclick="window.location.href='dashboard.html'">
+🏠 Dashboard
+</button>
+
+<button onclick="window.location.href='state-analytics.html'">
+🇮🇳 State Analytics
+</button>
+
+<button onclick="window.location.href='constituencies.html'">
+📊 Constituencies
+</button>
+
+</div>
+
+</div>
+
+<div class="main">
+
+<div class="ticker" id="ticker">
+
+✔ Bihar vote synchronization completed
+
+</div>
+
+<div class="topbar">
+
+<h1>
+Indian Election Dashboard
+</h1>
+
+<h3 id="clock"></h3>
+
+</div>
+
+<select
+class="state-select"
+id="stateSelector"
+onchange="changeState()">
+
+<option>West Bengal</option>
+<option>Bihar</option>
+<option>Uttar Pradesh</option>
+<option>Maharashtra</option>
+<option>Karnataka</option>
+<option>Tamil Nadu</option>
+<option>Punjab</option>
+<option>Delhi</option>
+<option>Gujarat</option>
+<option>Rajasthan</option>
+<option>Kerala</option>
+<option>Odisha</option>
+<option>Jharkhand</option>
+<option>Assam</option>
+<option>Haryana</option>
+<option>Madhya Pradesh</option>
+<option>Chhattisgarh</option>
+<option>Goa</option>
+<option>Tripura</option>
+<option>Manipur</option>
+<option>Nagaland</option>
+<option>Mizoram</option>
+<option>Sikkim</option>
+<option>Arunachal Pradesh</option>
+<option>Meghalaya</option>
+<option>Telangana</option>
+<option>Andhra Pradesh</option>
+<option>Jammu and Kashmir</option>
+
+</select>
+
+<br><br>
+
+<div class="panel">
+
+<h2 style="margin-bottom:20px;">
+Interactive India Election Map
+</h2>
+
+<div class="india-map">
+
+<button class="state-btn" onclick="selectState('West Bengal')">West Bengal</button>
+
+<button class="state-btn" onclick="selectState('Bihar')">Bihar</button>
+
+<button class="state-btn" onclick="selectState('Uttar Pradesh')">UP</button>
+
+<button class="state-btn" onclick="selectState('Maharashtra')">Maharashtra</button>
+
+<button class="state-btn" onclick="selectState('Karnataka')">Karnataka</button>
+
+<button class="state-btn" onclick="selectState('Tamil Nadu')">Tamil Nadu</button>
+
+<button class="state-btn" onclick="selectState('Punjab')">Punjab</button>
+
+<button class="state-btn" onclick="selectState('Delhi')">Delhi</button>
+
+<button class="state-btn" onclick="selectState('Gujarat')">Gujarat</button>
+
+<button class="state-btn" onclick="selectState('Kerala')">Kerala</button>
+
+<button class="state-btn" onclick="selectState('Assam')">Assam</button>
+
+<button class="state-btn" onclick="selectState('Rajasthan')">Rajasthan</button>
+
+<button class="state-btn" onclick="selectState('Telangana')">Telangana</button>
+
+<button class="state-btn" onclick="selectState('Andhra Pradesh')">Andhra</button>
+
+<button class="state-btn" onclick="selectState('Jammu and Kashmir')">J&K</button>
+
+</div>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>
+Leading Party
+</h3>
+
+<h1 id="party">
+BJP
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>
+Voter Turnout
+</h3>
+
+<h1 id="turnout">
+81%
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>
+Constituencies
+</h3>
+
+<h1 id="constituencies">
+294
+</h1>
+
+</div>
+
+<div class="card">
+
+<h3>
+Election Status
+</h3>
+
+<h1>
+LIVE
+</h1>
+
+</div>
+
+</div>
+
+<div class="grid">
+
+<div class="panel">
+
+<h2 style="margin-bottom:20px;">
+Party Performance
+</h2>
+
+<div class="party">
+<div>
+<h3>BJP</h3>
+<p>Leading in North India</p>
+</div>
+<h2>182</h2>
+</div>
+
+<div class="party">
+<div>
+<h3>INC</h3>
+<p>South performance</p>
+</div>
+<h2>97</h2>
+</div>
+
+<div class="party">
+<div>
+<h3>TMC</h3>
+<p>Eastern region</p>
+</div>
+<h2>83</h2>
+</div>
+
+</div>
+
+<div class="panel">
+
+<h2 style="margin-bottom:20px;">
+Check Voter Registration
+</h2>
+
+<input
+id="name"
+placeholder="Enter Name">
+
+<input
+id="voterId"
+placeholder="Enter Voter ID">
+
+<button
+class="verify-btn"
+onclick="verifyVoter()">
+
+Verify Voter
+
+</button>
+
+<br><br>
+
+<div id="result"></div>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+VoteFlow Election Intelligence Platform
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
